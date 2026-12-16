@@ -11,9 +11,9 @@
   <line x1="0" y1="32" x2="880" y2="32" stroke="#e4e4e7" stroke-width="1"/>
   <line x1="0" y1="178" x2="880" y2="178" stroke="#d4d4d8" stroke-width="1.5"/>
 
-  <!-- Restrained animated vermilion scan rule -->
-  <rect x="0" y="177" width="76" height="2.5" fill="#ea580c">
-    <animate attributeName="x" values="0;804;0" dur="12s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+  <!-- Grid-aligned vermilion rule locked cleanly to the right column (x=604..880) -->
+  <rect x="604" y="177" width="276" height="2.5" fill="#ea580c">
+    <animate attributeName="opacity" values="1;0.55;1" dur="4.5s" repeatCount="indefinite"/>
   </rect>
 
   <!-- Header metadata -->

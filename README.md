@@ -32,7 +32,7 @@
       </ul>
       <br>
       <sub><b>FOCUS AREAS</b></sub><br>
-      <sub><code>Predictive Modeling</code> <code>Optimization</code> <code>Inference Speed</code> <code>Full-Stack AI</code> <code>Developer Tooling</code> <code>Multi-Agent Systems</code></sub>
+      <sub><code>Predictive&nbsp;Modeling</code> <code>Optimization</code> <code>Inference&nbsp;Speed</code> <code>Full-Stack&nbsp;AI</code> <code>Developer&nbsp;Tooling</code> <code>Multi-Agent&nbsp;Systems</code></sub>
     </td>
     <td width="45%" valign="top">
       <a href="https://hydroloom-ai.vercel.app">
